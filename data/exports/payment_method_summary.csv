@@ -1,0 +1,7 @@
+payment_method_id,payment_method,transaction_count,total_spend,avg_transaction,spend_share_pct
+4,Net Banking,30,222180.94,7406.03,30.85
+1,UPI,211,164765.77,780.88,22.88
+2,Credit Card,146,153360.7,1050.42,21.3
+3,Debit Card,98,79208.91,808.25,11.0
+6,Auto-Debit,53,62223.86,1174.04,8.64
+5,Cash,70,38392.13,548.46,5.33

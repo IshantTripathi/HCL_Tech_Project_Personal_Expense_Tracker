@@ -1,0 +1,653 @@
+transaction_id,transaction_date,transaction_type,category,payment_method,merchant,amount,notes
+TXN-01001,2025-01-01,Income,Salary,Net Banking,TechNova Solutions Pvt Ltd - Monthly Salary,68000.0,Monthly salary credit - Jan 2025
+TXN-01002,2025-01-02,Expense,Housing & Rent,Net Banking,House Rent - Sector 62,16000.0,Monthly apartment rent
+TXN-01003,2025-01-05,Expense,Housing & Rent,Auto-Debit,Society Maintenance Fee,1800.0,Monthly RWA maintenance
+TXN-01004,2025-01-10,Expense,Utilities & Bills,Auto-Debit,UPPCL Electricity Bill,1397.6,Recurring utility payment
+TXN-01005,2025-01-09,Expense,Utilities & Bills,Auto-Debit,Airtel Fiber Broadband,943.0,Recurring utility payment
+TXN-01006,2025-01-09,Expense,Utilities & Bills,UPI,Jio Postpaid,589.0,Recurring utility payment
+TXN-01007,2025-01-08,Expense,Utilities & Bills,UPI,IGL Piped Gas,429.0,Recurring utility payment
+TXN-01008,2025-01-22,Expense,Groceries,Credit Card,Local Sabzi Mandi,917.51,Groceries purchase
+TXN-01009,2025-01-03,Expense,Groceries,Credit Card,Zepto,487.21,Groceries purchase
+TXN-01010,2025-01-02,Expense,Groceries,UPI,Blinkit,1060.14,Groceries purchase
+TXN-01011,2025-01-07,Expense,Groceries,UPI,Local Sabzi Mandi,1120.98,Groceries purchase
+TXN-01012,2025-01-20,Expense,Groceries,UPI,Local Sabzi Mandi,195.67,Groceries purchase
+TXN-01013,2025-01-07,Expense,Groceries,Credit Card,Reliance Fresh,403.3,Groceries purchase
+TXN-01014,2025-01-23,Expense,Groceries,Credit Card,Zepto,860.91,Groceries purchase
+TXN-01015,2025-01-08,Expense,Groceries,Debit Card,Local Sabzi Mandi,718.8,Groceries purchase
+TXN-01016,2025-01-09,Expense,Groceries,UPI,BigBasket,814.62,
+TXN-01017,2025-01-11,Expense,Dining & Cafes,Credit Card,Swiggy,315.27,Dining & Cafes purchase
+TXN-01018,2025-01-07,Expense,Dining & Cafes,Credit Card,Zomato,731.06,Dining & Cafes purchase
+TXN-01019,2025-01-03,Expense,Dining & Cafes,Credit Card,Zomato,706.67,Dining & Cafes purchase
+TXN-01020,2025-01-12,Expense,Dining & Cafes,Credit Card,Third Wave Coffee,535.85,Dining & Cafes purchase
+TXN-01021,2025-01-09,Expense,Dining & Cafes,,Dominos,790.54,Dining & Cafes purchase
+TXN-01022,2025-01-15,Expense,Dining & Cafes,Cash,Zomato,632.2,Dining & Cafes purchase
+TXN-01023,2025-01-30,Expense,Dining & Cafes,Credit Card,Zomato,313.77,Dining & Cafes purchase
+TXN-01024,2025-01-18,Expense,Dining & Cafes,Credit Card,Dominos,608.5,Dining & Cafes purchase
+TXN-01025,2025-01-20,Expense,Dining & Cafes,Credit Card,Third Wave Coffee,289.87,Dining & Cafes purchase
+TXN-01026,2025-01-07,Expense,  groceries  ,Cash,Zomato,730.83,Dining & Cafes purchase
+TXN-01027,2025-01-22,Expense,Transportation,UPI,IndianOil Petrol,447.02,Transportation purchase
+TXN-01028,2025-01-03,Expense,Transportation,UPI,Uber India,411.94,Transportation purchase
+TXN-01029,2025-01-13,Expense,Transportation,Debit Card,Rapido,282.96,Transportation purchase
+TXN-01030,2025-01-21,Expense,Transportation,Debit Card,Delhi Metro Recharge,777.86,Transportation purchase
+TXN-01031,2025-01-12,Expense,Transportation,Debit Card,Delhi Metro Recharge,419.82,Transportation purchase
+TXN-01032,2025-01-22,Expense,Transportation,Debit Card,Uber India,348.63,Transportation purchase
+TXN-01033,2025-01-18,Expense,Shopping & Apparel,Debit Card,Myntra,1285.9,Shopping & Apparel purchase
+TXN-01034,2025-01-06,Expense,Shopping & Apparel,UPI,Decathlon,1949.23,Shopping & Apparel purchase
+TXN-01035,2025-01-09,Expense,Shopping & Apparel,Debit Card,Uniqlo,1824.08,Shopping & Apparel purchase
+TXN-01036,2025-01-22,Expense,Entertainment & OTT,UPI,Netflix India,665.57,Entertainment & OTT purchase
+TXN-01037,2025-01-08,Expense,Entertainment & OTT,Credit Card,PVR Cinemas,670.63,Entertainment & OTT purchase
+TXN-01038,2025-01-13,Expense,Entertainment & OTT,UPI,Netflix India,1149.66,Entertainment & OTT purchase
+TXN-01039,2025-01-30,Expense,Healthcare,Credit Card,Dr. Lal PathLabs,707.11,Healthcare purchase
+TXN-01040,2025-01-07,Expense,Healthcare,Credit Card,Max Clinic Consultation,659.49,Healthcare purchase
+TXN-01041,2025-01-29,Expense,Education & Upskilling,upi ,GeeksforGeeks Prep,743.11,Education & Upskilling purchase
+TXN-01042,2025-01-05,Expense,Education & Upskilling,UPI,Udemy Course,1457.99,Education & Upskilling purchase
+TXN-01043,2025-01-08,Expense,Education & Upskilling,Net Banking,O'Reilly Tech Books,1714.49,Education & Upskilling purchase
+TXN-01044,2025-01-24,Expense,Education & Upskilling,Net Banking,GeeksforGeeks Prep,1093.03,Education & Upskilling purchase
+TXN-01045,2025-01-12,Expense,Travel & Leisure,Credit Card,MakeMyTrip Hotel,1475.83,Travel & Leisure purchase
+TXN-01046,2025-01-17,Expense,Travel & Leisure,Net Banking,IRCTC Rail Ticket,1493.07,Travel & Leisure purchase
+TXN-01047,2025-01-25,Expense,Travel & Leisure,Credit Card,IRCTC Rail Ticket,3115.65,Travel & Leisure purchase
+TXN-01048,2025-01-31,Expense,Groceries,UPI,Blinkit,441.7,Month-end grocery restock
+TXN-01049,2025-02-01,Income,Salary,Net Banking,TechNova Solutions Pvt Ltd - Monthly Salary,68000.0,Monthly salary credit - Feb 2025
+TXN-01050,2025-02-12,Income,Freelance,Net Banking,Data Analytics Gig,13416.0,Project milestone payout
+TXN-01051,2025-02-02,Expense,Housing & Rent,Net Banking,House Rent - Sector 62,16000.0,Monthly apartment rent
+TXN-01052,2025-02-05,Expense,Housing & Rent,Auto-Debit,Society Maintenance Fee,1800.0,Monthly RWA maintenance
+TXN-01053,2025-02-15,Expense,Utilities & Bills,Auto-Debit,UPPCL Electricity Bill,1367.49,Recurring utility payment
+TXN-01054,2025-02-13,Expense,Utilities & Bills,Auto-Debit,Airtel Fiber Broadband,943.0,Recurring utility payment
+TXN-01055,2025-02-14,Expense,Utilities & Bills,UPI,Jio Postpaid,589.0,Recurring utility payment
+TXN-01056,2025-02-10,expense,Utilities & Bills,UPI,IGL Piped Gas,558.52,Recurring utility payment
+TXN-01057,2025-02-22,Expense,Groceries,Credit Card,Blinkit,1057.84,Groceries purchase
+TXN-01058,2025-02-22,Expense,Groceries,Credit Card,DMart Ready,993.81,Groceries purchase
+TXN-01059,2025-02-25,Expense,Groceries,Credit Card,DMart Ready,607.04,Groceries purchase
+TXN-01060,2025-02-04,Expense,Groceries,Debit Card,Zepto,894.29,Groceries purchase
+TXN-01061,2025-02-06,Expense,Groceries,Debit Card,Blinkit,857.34,Groceries purchase
+TXN-01062,2025-02-24,Expense,Groceries,Credit Card,DMart Ready,889.98,Groceries purchase
+TXN-01063,2025-02-17,Expense,Groceries,UPI,Local Sabzi Mandi,1098.86,Groceries purchase
+TXN-01064,2025-02-04,Expense,Groceries,Credit Card,DMart Ready,891.55,Groceries purchase
+TXN-01065,2025-02-27,Expense,Groceries,Credit Card,Local Sabzi Mandi,1037.25,Groceries purchase
+TXN-01066,2025-02-05,Expense,Dining & Cafes,Credit Card,Swiggy,536.22,Dining & Cafes purchase
+TXN-01067,2025-02-18,Expense,Dining & Cafes,Cash,Zomato,589.39,Dining & Cafes purchase
+TXN-01068,2025-02-20,Expense,Dining & Cafes,Credit Card,Haldiram's,671.51,Dining & Cafes purchase
+TXN-01069,2025-02-01,Expense,Dining & Cafes,UPI,Blue Tokai Coffee,170.28,Dining & Cafes purchase
+TXN-01070,2025-02-27,Expense,Dining & Cafes,Credit Card,Swiggy,443.28,Dining & Cafes purchase
+TXN-01071,2025-02-02,Expense,Dining & Cafes,UPI,Third Wave Coffee,407.11,Dining & Cafes purchase
+TXN-01072,2025-02-03,Expense,Dining & Cafes,UPI,Dominos,366.67,Dining & Cafes purchase
+TXN-01073,2025-02-16,Expense,Dining & Cafes,UPI,Third Wave Coffee,453.97,Dining & Cafes purchase
+TXN-01074,2025-02-05,Expense,Transportation,Cash,Rapido,848.68,Transportation purchase
+TXN-01075,2025-02-18,Expense,Transportation,UPI,IndianOil Petrol,234.88,Transportation purchase
+TXN-01076,2025-02-17,Expense,Transportation,Cash,Rapido,711.75,Transportation purchase
+TXN-01077,2025-02-07,Expense,Transportation,Cash,Delhi Metro Recharge,60.0,Transportation purchase
+TXN-01078,2025-02-23,Expense,Transportation,Debit Card,Rapido,372.93,Transportation purchase
+TXN-01079,2025-02-22,Expense,Transportation,Cash,IndianOil Petrol,502.32,Transportation purchase
+TXN-01080,2025-02-15,Expense,Transportation,Cash,Rapido,612.42,Transportation purchase
+TXN-01081,2025-02-08,Expense,Shopping & Apparel,Credit Card,Amazon India,2083.42,Shopping & Apparel purchase
+TXN-01082,2025-02-11,Expense,Shopping & Apparel,Credit Card,Uniqlo,2145.01,Shopping & Apparel purchase
+TXN-01083,2025-02-19,Expense,Entertainment & OTT,Credit Card,Netflix India,452.36,Entertainment & OTT purchase
+TXN-01084,2025-02-03,Expense,Entertainment & OTT,Auto-Debit,Netflix India,420.54,Entertainment & OTT purchase
+TXN-01085,2025-02-08,Expense,Entertainment & OTT,Credit Card,Netflix India,790.23,Entertainment & OTT purchase
+TXN-01086,2025-02-03,Expense,Healthcare,Credit Card,1mg Order,803.91,Healthcare purchase
+TXN-01087,2025-02-09,Expense,Healthcare,Credit Card,Max Clinic Consultation,315.94,Healthcare purchase
+TXN-01088,2025-02-07,Expense,Healthcare,Credit Card,1mg Order,380.02,Healthcare purchase
+TXN-01089,2025-02-08,Expense,Education & Upskilling,UPI,GeeksforGeeks Prep,690.27,Education & Upskilling purchase
+TXN-01090,2025-02-07,Expense,Education & Upskilling,Credit Card,Coursera Subscription,1398.58,Education & Upskilling purchase
+TXN-01091,2025-02-22,Expense,Education & Upskilling,UPI,O'Reilly Tech Books,1221.21,Education & Upskilling purchase
+TXN-01092,2025-02-14,Expense,Education & Upskilling,UPI,GeeksforGeeks Prep,1495.24,Education & Upskilling purchase
+TXN-01093,2025-02-22,Expense,Travel & Leisure,UPI,IRCTC Rail Ticket,1930.02,Travel & Leisure purchase
+TXN-01094,2025-02-28,Expense,Groceries,UPI,Blinkit,386.37,Month-end grocery restock
+TXN-01095,2025-02-17,Refund,Travel & Leisure,Credit Card,MakeMyTrip Hotel,479.91,Order cancellation / item return refund
+TXN-01096,2025-03-01,Income,Salary,,TechNova Solutions Pvt Ltd - Monthly Salary,68000.0,Monthly salary credit - Mar 2025
+TXN-01097,2025-03-31,Income,Dividends & Interest,Net Banking,FD Quarterly Interest,1917.78,Quarterly interest/dividend credit
+TXN-01098,2025-03-02,Expense,Housing & Rent,Net Banking,House Rent - Sector 62,16000.0,Monthly apartment rent
+TXN-01099,2025-03-05,Expense,Housing & Rent,Auto-Debit,Society Maintenance Fee,1800.0,Monthly RWA maintenance
+TXN-01100,2025-03-09,Expense,Utilities & Bills,Auto-Debit,UPPCL Electricity Bill,1245.32,Recurring utility payment
+TXN-01101,2025-03-07,Expense,Utilities & Bills,Auto-Debit,Airtel Fiber Broadband,943.0,Recurring utility payment
+TXN-01102,2025-03-13,Expense,Utilities & Bills,UPI,Jio Postpaid,589.0,Recurring utility payment
+TXN-01103,2025-03-18,Expense,Utilities & Bills,UPI,IGL Piped Gas,520.28,Recurring utility payment
+TXN-01104,2025-03-02,Expense,Groceries,Credit Card,Local Sabzi Mandi,870.73,Groceries purchase
+TXN-01105,2025-03-27,Expense,Groceries,UPI,Blinkit,1020.19,Groceries purchase
+TXN-01106,2025-03-30,Expense,Groceries,UPI,BigBasket,721.01,Groceries purchase
+TXN-01107,2025-03-14,Expense,Groceries,Debit Card,Zepto,966.17,Groceries purchase
+TXN-01108,2025-03-07,Expense,Groceries,Debit Card,Blinkit,608.18,Groceries purchase
+TXN-01109,2025-03-06,Expense,Groceries,Debit Card,Blinkit,703.82,Groceries purchase
+TXN-01110,2025-03-13,Expense,Groceries,Debit Card,Zepto,697.84,Groceries purchase
+TXN-01111,2025-03-10,Expense,Groceries,Debit Card,Reliance Fresh,437.33,Groceries purchase
+TXN-01112,2025-03-31,Expense,Groceries,Credit Card,Local Sabzi Mandi,975.83,Groceries purchase
+TXN-01113,2025-03-05,Expense,Dining & Cafes,UPI,Blue Tokai Coffee,407.34,Dining & Cafes purchase
+TXN-01114,2025-03-07,Expense,Dining & Cafes,UPI,Third Wave Coffee,523.0,Dining & Cafes purchase
+TXN-01115,2025-03-24,Expense,Dining & Cafes,Cash,Zomato,635.38,Dining & Cafes purchase
+TXN-01116,2025-03-24,Expense,Dining & Cafes,Credit Card,Zomato,627.17,
+TXN-01117,2025-03-02,Expense,Dining & Cafes,Cash,Haldiram's,679.69,Dining & Cafes purchase
+TXN-01118,2025-03-17,Expense,Dining & Cafes,Cash,Swiggy,496.36,Dining & Cafes purchase
+TXN-01119,2025-03-02,Expense,Dining & Cafes,Cash,Zomato,418.41,Dining & Cafes purchase
+TXN-01120,2025-03-28,Expense,Dining & Cafes,UPI,Zomato,500.87,Dining & Cafes purchase
+TXN-01121,2025-03-20,Expense,Dining & Cafes,UPI,Dominos,120.0,Dining & Cafes purchase
+TXN-01122,2025-03-28,Expense,Dining & Cafes,UPI,Haldiram's,172.69,Dining & Cafes purchase
+TXN-01123,2025-03-04,Expense,Dining & Cafes,Cash,Swiggy,202.55,Dining & Cafes purchase
+TXN-01124,2025-03-19,Expense,Dining & Cafes,Cash,Zomato,280.66,Dining & Cafes purchase
+TXN-01125,2025-03-20,Expense,Dining & Cafes,UPI,Haldiram's,615.95,Dining & Cafes purchase
+TXN-01126,2025-03-30,Expense,Transportation,Debit Card,Delhi Metro Recharge,224.58,Transportation purchase
+TXN-01127,2025-03-22,Expense,Transportation,Cash,IndianOil Petrol,361.68,Transportation purchase
+TXN-01128,2025-03-08,Expense,Transportation,Debit Card,Rapido,797.8,Transportation purchase
+TXN-01129,2025-03-05,Expense,Transportation,Cash,IndianOil Petrol,367.37,Transportation purchase
+TXN-01130,2025-03-15,Expense,Transportation,Debit Card,Uber India,651.75,Transportation purchase
+TXN-01131,2025-03-01,Expense,Transportation,Debit Card,Ola Cabs,217.26,Transportation purchase
+TXN-01132,2025-03-19,Expense,Transportation,UPI,Uber India,406.59,Transportation purchase
+TXN-01133,2025-03-18,Expense,Transportation,UPI,Ola Cabs,212.99,Transportation purchase
+TXN-01134,2025-03-05,Expense,Shopping & Apparel,UPI,Amazon India,1295.73,Shopping & Apparel purchase
+TXN-01135,2025-03-29,Expense,Shopping & Apparel,Credit Card,Flipkart,2180.23,Shopping & Apparel purchase
+TXN-01136,2025-03-10,Expense,Shopping & Apparel,Credit Card,Decathlon,350.0,Shopping & Apparel purchase
+TXN-01137,2025-03-27,Expense,Shopping & Apparel,Debit Card,Flipkart,1875.82,Shopping & Apparel purchase
+TXN-01138,2025-03-22,Expense,Entertainment & OTT,Auto-Debit,PVR Cinemas,616.57,Entertainment & OTT purchase
+TXN-01139,2025-03-30,Expense,Entertainment & OTT,Auto-Debit,Netflix India,383.64,Entertainment & OTT purchase
+TXN-01140,2025-03-09,Expense,Healthcare,UPI,Apollo Pharmacy,239.27,Healthcare purchase
+TXN-01141,2025-03-24,Expense,Healthcare,Credit Card,1mg Order,922.46,Healthcare purchase
+TXN-01142,2025-03-10,Expense,Education & Upskilling,Net Banking,Udemy Course,885.25,Education & Upskilling purchase
+TXN-01143,2025-03-23,Expense,Education & Upskilling,UPI,Udemy Course,1266.34,Education & Upskilling purchase
+TXN-01144,2025-03-22,Expense,Education & Upskilling,Net Banking,O'Reilly Tech Books,1160.93,Education & Upskilling purchase
+TXN-01145,2025-03-09,Expense,Travel & Leisure,Credit Card,IRCTC Rail Ticket,4161.96,Travel & Leisure purchase
+TXN-01146,2025-03-21,Expense,Travel & Leisure,Net Banking,IndiGo Airlines,2136.71,Travel & Leisure purchase
+TXN-01147,2025-03-02,Expense,Travel & Leisure,Credit Card,IndiGo Airlines,1274.15,Travel & Leisure purchase
+TXN-01148,2025-03-31,Expense,Groceries,UPI,Blinkit,812.67,Month-end grocery restock
+TXN-01149,2025-04-01,Income,Salary,Net Banking,TechNova Solutions Pvt Ltd - Monthly Salary,68000.0,Monthly salary credit - Apr 2025
+TXN-01150,2025-04-20,Income,Freelance,Net Banking,Web Dev Consulting,9147.0,Project milestone payout
+TXN-01151,2025-04-02,Expense,Housing & Rent,Net Banking,House Rent - Sector 62,16000.0,Monthly apartment rent
+TXN-01152,2025-04-05,Expense,Housing & Rent,Auto-Debit,Society Maintenance Fee,1800.0,Monthly RWA maintenance
+TXN-01153,2025-04-12,Expense,Utilities & Bills,Auto-Debit,UPPCL Electricity Bill,1468.86,Recurring utility payment
+TXN-01154,2025-04-14,Expense,Utilities & Bills,Auto-Debit,Airtel Fiber Broadband,943.0,Recurring utility payment
+TXN-01155,2025-04-06,Expense,Utilities & Bills,UPI,Jio Postpaid,589.0,Recurring utility payment
+TXN-01156,2025-04-07,Expense,Utilities & Bills,UPI,IGL Piped Gas,618.6,Recurring utility payment
+TXN-01157,2025-04-29,Expense,Groceries,Credit Card,BigBasket,877.37,Groceries purchase
+TXN-01158,2025-04-18,Expense,Groceries,UPI,DMart Ready,890.4,Groceries purchase
+TXN-01159,2025-04-19,Expense,Groceries,Credit Card,BigBasket,1254.94,Groceries purchase
+TXN-01160,2025-04-14,Expense,Groceries,UPI,Blinkit,1087.24,Groceries purchase
+TXN-01161,2025-04-10,Expense,Groceries,Debit Card,Blinkit,934.2,Groceries purchase
+TXN-01162,2025-04-29,Expense,Groceries,Debit Card,BigBasket,1288.26,Groceries purchase
+TXN-01163,2025-04-22,Expense,Groceries,UPI,Reliance Fresh,439.6,Groceries purchase
+TXN-01164,2025-04-04,Expense,Groceries,Debit Card,Local Sabzi Mandi,615.28,Groceries purchase
+TXN-01165,2025-04-29,Expense,Groceries,Debit Card,Local Sabzi Mandi,523.5,Groceries purchase
+TXN-01166,2025-04-30,Expense,Dining & Cafes,UPI,Swiggy,426.45,Dining & Cafes purchase
+TXN-01167,2025-04-26,Expense,Dining & Cafes,UPI,Haldiram's,189.6,Dining & Cafes purchase
+TXN-01168,2025-04-01,Expense,Dining & Cafes,UPI,Dominos,672.44,Dining & Cafes purchase
+TXN-01169,2025-04-30,Expense,Dining & Cafes,Credit Card,Haldiram's,466.67,Dining & Cafes purchase
+TXN-01170,2025-04-26,Expense,Dining & Cafes,Cash,Dominos,167.01,Dining & Cafes purchase
+TXN-01171,2025-04-26,Expense,Dining & Cafes,,Blue Tokai Coffee,276.26,Dining & Cafes purchase
+TXN-01172,2025-04-06,Expense,Dining & Cafes,Cash,Zomato,595.24,Dining & Cafes purchase
+TXN-01173,2025-04-13,Expense,Dining & Cafes,UPI,Haldiram's,721.15,Dining & Cafes purchase
+TXN-01174,2025-04-07,Expense,Transportation,Debit Card,IndianOil Petrol,979.15,Transportation purchase
+TXN-01175,2025-04-10,Expense,Transportation,UPI,Delhi Metro Recharge,1217.6,Transportation purchase
+TXN-01176,2025-04-01,Expense,Transportation,Cash,Delhi Metro Recharge,567.75,Transportation purchase
+TXN-01177,2025-04-13,Expense,Transportation,Debit Card,IndianOil Petrol,202.72,Transportation purchase
+TXN-01178,2025-04-28,Expense,Transportation,UPI,IndianOil Petrol,60.0,Transportation purchase
+TXN-01179,2025-04-12,Expense,Transportation,Cash,Ola Cabs,529.6,Transportation purchase
+TXN-01180,2025-04-13,Expense,Transportation,Cash,Ola Cabs,248.64,Transportation purchase
+TXN-01181,2025-04-01,Expense,Shopping & Apparel,Credit Card,Flipkart,1238.48,Shopping & Apparel purchase
+TXN-01182,2025-04-06,Expense,Shopping & Apparel,Debit Card,Flipkart,1090.93,Shopping & Apparel purchase
+TXN-01183,2025-04-02,Expense,Shopping & Apparel,Credit Card,Uniqlo,1444.41,Shopping & Apparel purchase
+TXN-01184,2025-04-14,Expense,Shopping & Apparel,UPI,Flipkart,2349.49,Shopping & Apparel purchase
+TXN-01185,2025-04-20,Expense,Entertainment & OTT,Auto-Debit,Netflix India,593.97,Entertainment & OTT purchase
+TXN-01186,2025-04-13,Expense,Entertainment & OTT,Auto-Debit,Spotify Premium,505.58,Entertainment & OTT purchase
+TXN-01187,2025-04-09,Expense,Entertainment & OTT,Credit Card,BookMyShow,260.02,Entertainment & OTT purchase
+TXN-01188,2025-04-01,Expense,Entertainment & OTT,Auto-Debit,Amazon Prime,149.0,Entertainment & OTT purchase
+TXN-01189,2025-04-22,Expense,Entertainment & OTT,Auto-Debit,Spotify Premium,413.83,Entertainment & OTT purchase
+TXN-01190,2025-04-14,Expense,Healthcare,UPI,Dr. Lal PathLabs,865.8,Healthcare purchase
+TXN-01191,2025-04-20,Expense,Healthcare,Debit Card,Apollo Pharmacy,1685.57,Healthcare purchase
+TXN-01192,2025-04-24,Expense,Healthcare,Debit Card,Dr. Lal PathLabs,948.62,Healthcare purchase
+TXN-01193,2025-04-11,Expense,Education & Upskilling,UPI,O'Reilly Tech Books,1641.37,Education & Upskilling purchase
+TXN-01194,2025-04-18,Expense,Education & Upskilling,Credit Card,Udemy Course,900.35,Education & Upskilling purchase
+TXN-01195,2025-04-14,Expense,Education & Upskilling,Net Banking,GeeksforGeeks Prep,557.53,Education & Upskilling purchase
+TXN-01196,2025-04-22,Expense,Education & Upskilling,Net Banking,Udemy Course,667.44,Education & Upskilling purchase
+TXN-01197,2025-04-13,Expense,Travel & Leisure,UPI,IRCTC Rail Ticket,1602.25,Travel & Leisure purchase
+TXN-01198,2025-04-10,Expense,Travel & Leisure,Net Banking,MakeMyTrip Hotel,4741.32,Travel & Leisure purchase
+TXN-01199,2025-04-30,Expense,Groceries,UPI,Blinkit,607.93,Month-end grocery restock
+TXN-01200,2025-04-21,Refund,Travel & Leisure,UPI,RedBus,780.14,Order cancellation / item return refund
+TXN-01201,2025-05-01,Income,Salary,Net Banking,TechNova Solutions Pvt Ltd - Monthly Salary,68000.0,Monthly salary credit - May 2025
+TXN-01202,2025-05-20,Income,Freelance,Net Banking,Upwork Client Payment,14875.0,Project milestone payout
+TXN-01203,2025-05-02,Expense,Housing & Rent,Net Banking,House Rent - Sector 62,16000.0,Monthly apartment rent
+TXN-01204,2025-05-05,Expense,Housing & Rent,Auto-Debit,Society Maintenance Fee,1800.0,Monthly RWA maintenance
+TXN-01205,2025-05-18,Expense,Utilities & Bills,Auto-Debit,UPPCL Electricity Bill,2062.46,Recurring utility payment
+TXN-01206,2025-05-17,Expense,Utilities & Bills,Auto-Debit,Airtel Fiber Broadband,943.0,Recurring utility payment
+TXN-01207,2025-05-08,Expense,Utilities & Bills,UPI,Jio Postpaid,589.0,Recurring utility payment
+TXN-01208,2025-05-16,Expense,Utilities & Bills,UPI,IGL Piped Gas,744.43,Recurring utility payment
+TXN-01209,2025-05-10,Expense,Groceries,Credit Card,Reliance Fresh,557.16,Groceries purchase
+TXN-01210,2025-05-21,Expense,Groceries,Credit Card,DMart Ready,1088.32,Groceries purchase
+TXN-01211,2025-05-03,Expense,Groceries,UPI,Reliance Fresh,531.06,Groceries purchase
+TXN-01212,2025-05-10,Expense,Groceries,UPI,BigBasket,1118.1,Groceries purchase
+TXN-01213,2025-05-05,Expense,Groceries,UPI,Blinkit,943.18,Groceries purchase
+TXN-01214,2025-05-08,Expense,Groceries,Debit Card,Local Sabzi Mandi,769.88,Groceries purchase
+TXN-01215,2025-05-28,Expense,Groceries,UPI,Zepto,806.96,Groceries purchase
+TXN-01216,2025-05-14,Expense,Groceries,Credit Card,Local Sabzi Mandi,610.47,Groceries purchase
+TXN-01217,2025-05-07,Expense,Groceries,Credit Card,Reliance Fresh,962.74,Groceries purchase
+TXN-01218,2025-05-16,Expense,Dining & Cafes,Credit Card,Swiggy,410.8,Dining & Cafes purchase
+TXN-01219,2025-05-05,Expense,Dining & Cafes,Cash,Dominos,225.85,Dining & Cafes purchase
+TXN-01220,2025-05-01,Expense,Dining & Cafes,UPI,Haldiram's,213.29,Dining & Cafes purchase
+TXN-01221,2025-05-08,Expense,Dining & Cafes,UPI,Dominos,561.42,Dining & Cafes purchase
+TXN-01222,2025-05-17,Expense,Dining & Cafes,Credit Card,Zomato,898.98,Dining & Cafes purchase
+TXN-01223,2025-05-18,Expense,Dining & Cafes,UPI,Zomato,558.4,Dining & Cafes purchase
+TXN-01224,2025-05-15,Expense,Dining & Cafes,UPI,Haldiram's,491.53,Dining & Cafes purchase
+TXN-01225,2025-05-22,Expense,Dining & Cafes,Cash,Third Wave Coffee,588.6,Dining & Cafes purchase
+TXN-01226,2025-05-20,Expense,Dining & Cafes,Credit Card,Haldiram's,833.44,
+TXN-01227,2025-05-20,Expense,Dining & Cafes,Cash,Third Wave Coffee,572.65,Dining & Cafes purchase
+TXN-01228,2025-05-27,Expense,Transportation,Cash,Rapido,353.16,Transportation purchase
+TXN-01229,2025-05-29,Expense,Transportation,UPI,Rapido,747.64,Transportation purchase
+TXN-01230,2025-05-15,Expense,Transportation,Debit Card,Delhi Metro Recharge,571.48,Transportation purchase
+TXN-01231,2025-05-27,Expense,Transportation,Cash,IndianOil Petrol,859.3,Transportation purchase
+TXN-01232,2025-05-25,Expense,Transportation,Cash,Rapido,507.64,Transportation purchase
+TXN-01233,2025-05-21,Expense,Transportation,UPI,IndianOil Petrol,141.64,Transportation purchase
+TXN-01234,2025-05-15,Expense,Transportation,UPI,IndianOil Petrol,104.28,Transportation purchase
+TXN-01235,2025-05-08,Expense,Transportation,Debit Card,IndianOil Petrol,889.24,Transportation purchase
+TXN-01236,2025-05-11,Expense,Transportation,Cash,Uber India,908.15,Transportation purchase
+TXN-01237,2025-05-05,Expense,Shopping & Apparel,Credit Card,Decathlon,1415.36,Shopping & Apparel purchase
+TXN-01238,2025-05-23,Expense,Shopping & Apparel,Credit Card,Myntra,1262.61,Shopping & Apparel purchase
+TXN-01239,2025-05-03,Expense,Shopping & Apparel,UPI,Decathlon,2646.08,Shopping & Apparel purchase
+TXN-01240,2025-05-18,Expense,Entertainment & OTT,UPI,BookMyShow,240.03,Entertainment & OTT purchase
+TXN-01241,2025-05-02,Expense,Entertainment & OTT,Credit Card,BookMyShow,299.48,Entertainment & OTT purchase
+TXN-01242,2025-05-13,Expense,Entertainment & OTT,Auto-Debit,Netflix India,730.13,Entertainment & OTT purchase
+TXN-01243,2025-05-28,Expense,Entertainment & OTT,Auto-Debit,BookMyShow,439.51,Entertainment & OTT purchase
+TXN-01244,2025-05-01,Expense,Healthcare,Debit Card,Dr. Lal PathLabs,887.7,Healthcare purchase
+TXN-01245,2025-05-25,Expense,Healthcare,Debit Card,Max Clinic Consultation,816.45,Healthcare purchase
+TXN-01246,2025-05-18,Expense,Healthcare,,1mg Order,1041.91,Healthcare purchase
+TXN-01247,2025-05-16,Expense,Healthcare,UPI,Dr. Lal PathLabs,1523.37,Healthcare purchase
+TXN-01248,2025-05-16,Expense,Education & Upskilling,Credit Card,GeeksforGeeks Prep,1195.29,Education & Upskilling purchase
+TXN-01249,2025-05-11,Expense,Education & Upskilling,Net Banking,GeeksforGeeks Prep,1471.97,Education & Upskilling purchase
+TXN-01250,2025-05-24,Expense,Education & Upskilling,Credit Card,GeeksforGeeks Prep,399.0,Education & Upskilling purchase
+TXN-01251,2025-05-30,Expense,Education & Upskilling,Credit Card,Coursera Subscription,1125.64,Education & Upskilling purchase
+TXN-01252,2025-05-19,Expense,Travel & Leisure,UPI,IRCTC Rail Ticket,1472.45,Travel & Leisure purchase
+TXN-01253,2025-05-03,Expense,Travel & Leisure,UPI,RedBus,1059.31,Travel & Leisure purchase
+TXN-01254,2025-05-05,Expense,Travel & Leisure,Net Banking,MakeMyTrip Hotel,1434.03,Travel & Leisure purchase
+TXN-01255,2025-05-31,Expense,Groceries,UPI,Blinkit,380.17,Month-end grocery restock
+TXN-01256,2025-06-01,Income,Salary,Net Banking,TechNova Solutions Pvt Ltd - Monthly Salary,68000.0,Monthly salary credit - Jun 2025
+TXN-01257,2025-06-30,Income,Dividends & Interest,Net Banking,Nifty 50 Index Dividend,1723.76,Quarterly interest/dividend credit
+TXN-01258,2025-06-02,Expense,Housing & Rent,Net Banking,House Rent - Sector 62,16000.0,Monthly apartment rent
+TXN-01259,2025-06-05,Expense,Housing & Rent,Auto-Debit,Society Maintenance Fee,1800.0,Monthly RWA maintenance
+TXN-01260,2025-06-12,Expense,Utilities & Bills,Auto-Debit,UPPCL Electricity Bill,2036.58,Recurring utility payment
+TXN-01261,2025-06-10,Expense,Utilities & Bills,Auto-Debit,Airtel Fiber Broadband,943.0,Recurring utility payment
+TXN-01262,2025-06-18,Expense,Utilities & Bills,UPI,Jio Postpaid,589.0,Recurring utility payment
+TXN-01263,2025-06-12,Expense,Utilities & Bills,UPI,IGL Piped Gas,541.5,Recurring utility payment
+TXN-01264,2025-06-27,Expense,Groceries,UPI,Zepto,713.08,Groceries purchase
+TXN-01265,2025-06-01,Expense,Groceries,Credit Card,Local Sabzi Mandi,1113.09,Groceries purchase
+TXN-01266,2025-06-02,Expense,Groceries,Debit Card,BigBasket,395.55,Groceries purchase
+TXN-01267,2025-06-21,Expense,Groceries,UPI,Reliance Fresh,829.8,Groceries purchase
+TXN-01268,2025-06-02,Expense,Groceries,UPI,BigBasket,665.07,Groceries purchase
+TXN-01269,2025-06-07,Expense,Groceries,UPI,Local Sabzi Mandi,715.14,Groceries purchase
+TXN-01270,2025-06-05,Expense,Groceries,UPI,BigBasket,1140.88,Groceries purchase
+TXN-01271,2025-06-16,Expense,Groceries,Credit Card,Blinkit,992.2,Groceries purchase
+TXN-01272,2025-06-19,Expense,Groceries,UPI,Zepto,1247.97,Groceries purchase
+TXN-01273,2025-06-23,Expense,Groceries,Debit Card,DMart Ready,770.56,Groceries purchase
+TXN-01274,2025-06-06,Expense,Groceries,Credit Card,Local Sabzi Mandi,597.3,Groceries purchase
+TXN-01275,2025-06-24,Expense,Groceries,Credit Card,Blinkit,748.37,Groceries purchase
+TXN-01276,2025-06-25,Expense,Groceries,UPI,DMart Ready,897.6,Groceries purchase
+TXN-01277,2025-06-04,Expense,Groceries,Credit Card,Blinkit,876.5,Groceries purchase
+TXN-01278,2025-06-19,Expense,Dining & Cafes,Cash,Haldiram's,259.75,Dining & Cafes purchase
+TXN-01279,2025-06-13,Expense,Dining & Cafes,Cash,Swiggy,541.72,Dining & Cafes purchase
+TXN-01280,2025-06-03,Expense,Dining & Cafes,Cash,Dominos,574.77,Dining & Cafes purchase
+TXN-01281,2025-06-27,Expense,Dining & Cafes,Cash,Swiggy,1124.19,Dining & Cafes purchase
+TXN-01282,2025-06-04,Expense,Dining & Cafes,Cash,Blue Tokai Coffee,970.44,Dining & Cafes purchase
+TXN-01283,2025-06-28,Expense,Dining & Cafes,Cash,Third Wave Coffee,315.22,Dining & Cafes purchase
+TXN-01284,2025-06-26,Expense,Dining & Cafes,UPI,Third Wave Coffee,451.03,Dining & Cafes purchase
+TXN-01285,2025-06-26,Expense,Dining & Cafes,UPI,Blue Tokai Coffee,168.77,Dining & Cafes purchase
+TXN-01286,2025-06-18,Expense,Dining & Cafes,Credit Card,Dominos,378.23,Dining & Cafes purchase
+TXN-01287,2025-06-03,Expense,Transportation,Cash,IndianOil Petrol,542.06,Transportation purchase
+TXN-01288,2025-06-01,Expense,Transportation,Debit Card,Rapido,773.52,Transportation purchase
+TXN-01289,2025-06-04,Expense,Transportation,Debit Card,IndianOil Petrol,270.44,Transportation purchase
+TXN-01290,2025-06-21,Expense,Transportation,Debit Card,Delhi Metro Recharge,289.92,Transportation purchase
+TXN-01291,2025-06-14,Expense,Transportation,UPI,Ola Cabs,60.0,Transportation purchase
+TXN-01292,2025-06-21,Expense,Transportation,Debit Card,Ola Cabs,417.71,Transportation purchase
+TXN-01293,2025-06-26,Expense,Transportation,Cash,Rapido,183.77,Transportation purchase
+TXN-01294,2025-06-15,Expense,Transportation,Debit Card,Ola Cabs,322.35,Transportation purchase
+TXN-01295,2025-06-11,Expense,Shopping & Apparel,Credit Card,Amazon India,892.35,Shopping & Apparel purchase
+TXN-01296,2025-06-09,Expense,Shopping & Apparel,UPI,Myntra,1479.3,Shopping & Apparel purchase
+TXN-01297,2025-06-25,Expense,Shopping & Apparel,UPI,Uniqlo,350.0,Shopping & Apparel purchase
+TXN-01298,2025-06-20,Expense,Shopping & Apparel,Debit Card,Decathlon,449.72,Shopping & Apparel purchase
+TXN-01299,2025-06-01,Expense,Entertainment & OTT,UPI,PVR Cinemas,1146.19,Entertainment & OTT purchase
+TXN-01300,2025-06-06,Expense,Entertainment & OTT,UPI,Spotify Premium,189.52,Entertainment & OTT purchase
+TXN-01301,2025-06-12,Expense,Entertainment & OTT,UPI,PVR Cinemas,242.9,Entertainment & OTT purchase
+TXN-01302,2025-06-09,Expense,Entertainment & OTT,Auto-Debit,PVR Cinemas,1064.34,Entertainment & OTT purchase
+TXN-01303,2025-06-17,Expense,Healthcare,UPI,Apollo Pharmacy,2197.28,Healthcare purchase
+TXN-01304,2025-06-24,Expense,Education & Upskilling,UPI,GeeksforGeeks Prep,564.22,Education & Upskilling purchase
+TXN-01305,2025-06-18,Expense,Education & Upskilling,Credit Card,GeeksforGeeks Prep,965.88,Education & Upskilling purchase
+TXN-01306,2025-06-15,Expense,Travel & Leisure,Credit Card,IRCTC Rail Ticket,2775.71,Travel & Leisure purchase
+TXN-01307,2025-06-10,Expense,Travel & Leisure,Credit Card,RedBus,4301.57,Travel & Leisure purchase
+TXN-01308,2025-06-23,Expense,Travel & Leisure,Credit Card,IndiGo Airlines,1314.46,Travel & Leisure purchase
+TXN-01309,2025-06-30,Expense,Groceries,UPI,Blinkit,748.38,Month-end grocery restock
+TXN-01310,2025-06-19,Refund,Dining & Cafes,UPI,Haldiram's,1445.96,Order cancellation / item return refund
+TXN-01311,2025-07-01,Income,Salary,Net Banking,TechNova Solutions Pvt Ltd - Monthly Salary,74000.0,Monthly salary credit - Jul 2025
+TXN-01312,2025-07-18,Income,Freelance,Net Banking,Web Dev Consulting,12264.0,Project milestone payout
+TXN-01313,2025-07-02,Expense,Housing & Rent,Net Banking,House Rent - Sector 62,16000.0,Monthly apartment rent
+TXN-01314,2025-07-05,Expense,Housing & Rent,Auto-Debit,Society Maintenance Fee,1800.0,Monthly RWA maintenance
+TXN-01315,2025-07-10,Expense,Utilities & Bills,Auto-Debit,UPPCL Electricity Bill,2384.0,Recurring utility payment
+TXN-01316,2025-07-09,Expense,Utilities & Bills,Auto-Debit,Airtel Fiber Broadband,943.0,Recurring utility payment
+TXN-01317,2025-07-07,Expense,Utilities & Bills,UPI,Jio Postpaid,589.0,Recurring utility payment
+TXN-01318,2025-07-17,Expense,Utilities & Bills,UPI,IGL Piped Gas,517.53,Recurring utility payment
+TXN-01319,2025-07-11,Expense,Groceries,UPI,Reliance Fresh,741.51,Groceries purchase
+TXN-01320,2025-07-18,Expense,Groceries,Credit Card,BigBasket,1068.75,Groceries purchase
+TXN-01321,2025-07-07,Expense,Groceries,UPI,Reliance Fresh,959.13,Groceries purchase
+TXN-01322,2025-07-16,Expense,Groceries,Debit Card,Reliance Fresh,699.63,Groceries purchase
+TXN-01323,2025-07-19,Expense,Groceries,Credit Card,Local Sabzi Mandi,777.18,Groceries purchase
+TXN-01324,2025-07-10,Expense,Groceries,UPI,BigBasket,380.03,Groceries purchase
+TXN-01325,2025-07-10,Expense,Groceries,UPI,DMart Ready,743.78,Groceries purchase
+TXN-01326,2025-07-06,Expense,Groceries,Debit Card,Blinkit,734.76,Groceries purchase
+TXN-01327,2025-07-23,Expense,Groceries,Credit Card,BigBasket,894.29,Groceries purchase
+TXN-01328,2025-07-09,Expense,Groceries,UPI,Blinkit,642.3,Groceries purchase
+TXN-01329,2025-07-23,Expense,Dining & Cafes,UPI,Dominos,633.17,Dining & Cafes purchase
+TXN-01330,2025-07-28,Expense,Dining & Cafes,Credit Card,Zomato,763.05,Dining & Cafes purchase
+TXN-01331,2025-07-28,Expense,Dining & Cafes,UPI,Third Wave Coffee,557.3,Dining & Cafes purchase
+TXN-01332,2025-07-10,Expense,Dining & Cafes,Credit Card,Haldiram's,604.42,Dining & Cafes purchase
+TXN-01333,2025-07-15,Expense,Dining & Cafes,Credit Card,Swiggy,532.76,Dining & Cafes purchase
+TXN-01334,2025-07-31,Expense,Dining & Cafes,UPI,Blue Tokai Coffee,520.02,Dining & Cafes purchase
+TXN-01335,2025-07-31,Expense,Dining & Cafes,Credit Card,Zomato,346.83,Dining & Cafes purchase
+TXN-01336,2025-07-27,Expense,Dining & Cafes,UPI,Haldiram's,595.96,Dining & Cafes purchase
+TXN-01337,2025-07-16,Expense,Dining & Cafes,UPI,Third Wave Coffee,496.65,Dining & Cafes purchase
+TXN-01338,2025-07-05,Expense,Transportation,UPI,Ola Cabs,1004.22,Transportation purchase
+TXN-01339,2025-07-31,Expense,Transportation,Debit Card,Uber India,869.07,Transportation purchase
+TXN-01340,2025-07-08,Expense,Transportation,UPI,Ola Cabs,560.32,Transportation purchase
+TXN-01341,2025-07-25,Expense,Transportation,Debit Card,Ola Cabs,261.61,Transportation purchase
+TXN-01342,2025-07-20,Expense,Transportation,Cash,Delhi Metro Recharge,170.77,Transportation purchase
+TXN-01343,2025-07-25,Expense,Transportation,Cash,Rapido,769.7,Transportation purchase
+TXN-01344,2025-07-30,Expense,Shopping & Apparel,UPI,Flipkart,1747.06,Shopping & Apparel purchase
+TXN-01345,2025-07-28,Expense,Shopping & Apparel,Debit Card,Decathlon,1910.11,Shopping & Apparel purchase
+TXN-01346,2025-07-10,Expense,Shopping & Apparel,Debit Card,Uniqlo,350.0,Shopping & Apparel purchase
+TXN-01347,2025-07-02,Expense,Shopping & Apparel,Debit Card,Amazon India,2245.58,Shopping & Apparel purchase
+TXN-01348,2025-07-31,Expense,Shopping & Apparel,Credit Card,Myntra,1890.82,Shopping & Apparel purchase
+TXN-01349,2025-07-22,Expense,Entertainment & OTT,Credit Card,Spotify Premium,239.08,Entertainment & OTT purchase
+TXN-01350,2025-07-08,Expense,Entertainment & OTT,Credit Card,Amazon Prime,417.97,Entertainment & OTT purchase
+TXN-01351,2025-07-03,Expense,Entertainment & OTT,Credit Card,Netflix India,623.84,Entertainment & OTT purchase
+TXN-01352,2025-07-14,Expense,Entertainment & OTT,UPI,Amazon Prime,564.69,Entertainment & OTT purchase
+TXN-01353,2025-07-10,Expense,Healthcare,UPI,1mg Order,758.52,Healthcare purchase
+TXN-01354,2025-07-10,Expense,Healthcare,Credit Card,Dr. Lal PathLabs,843.43,Healthcare purchase
+TXN-01355,2025-07-23,Expense,Healthcare,Debit Card,Apollo Pharmacy,776.61,Healthcare purchase
+TXN-01356,2025-07-22,Expense,Healthcare,UPI,Dr. Lal PathLabs,958.65,Healthcare purchase
+TXN-01357,2025-07-14,Expense,Education & Upskilling,Credit Card,Udemy Course,1885.75,Education & Upskilling purchase
+TXN-01358,2025-07-21,Expense,Education & Upskilling,Credit Card,O'Reilly Tech Books,399.0,Education & Upskilling purchase
+TXN-01359,2025-07-03,Expense,Travel & Leisure,Credit Card,MakeMyTrip Hotel,2139.46,Travel & Leisure purchase
+TXN-01360,2025-07-31,Expense,Groceries,UPI,Blinkit,825.58,Month-end grocery restock
+TXN-01361,2025-08-01,Income,Salary,Net Banking,TechNova Solutions Pvt Ltd - Monthly Salary,74000.0,Monthly salary credit - Aug 2025
+TXN-01362,2025-08-02,Expense,Housing & Rent,Net Banking,House Rent - Sector 62,16000.0,Monthly apartment rent
+TXN-01363,2025-08-05,Expense,Housing & Rent,Auto-Debit,Society Maintenance Fee,1800.0,Monthly RWA maintenance
+TXN-01364,2025-08-10,Expense,Utilities & Bills,Auto-Debit,UPPCL Electricity Bill,2233.06,Recurring utility payment
+TXN-01365,2025-08-13,Expense,Utilities & Bills,Auto-Debit,Airtel Fiber Broadband,943.0,Recurring utility payment
+TXN-01366,2025-08-07,Expense,Utilities & Bills,UPI,Jio Postpaid,589.0,Recurring utility payment
+TXN-01367,2025-08-13,Expense,Utilities & Bills,UPI,IGL Piped Gas,716.73,Recurring utility payment
+TXN-01368,2025-08-23,Expense,Groceries,Debit Card,DMart Ready,876.48,Groceries purchase
+TXN-01369,2025-08-17,Expense,Groceries,Credit Card,Zepto,914.72,Groceries purchase
+TXN-01370,2025-08-15,Expense,Groceries,UPI,Local Sabzi Mandi,700.99,Groceries purchase
+TXN-01371,2025-08-02,Expense,Groceries,Debit Card,Reliance Fresh,257.85,Groceries purchase
+TXN-01372,2025-08-11,Expense,Groceries,Credit Card,DMart Ready,924.96,Groceries purchase
+TXN-01373,2025-08-01,Expense,Groceries,UPI,BigBasket,1372.75,Groceries purchase
+TXN-01374,2025-08-31,Expense,Groceries,Credit Card,Local Sabzi Mandi,329.16,Groceries purchase
+TXN-01375,2025-08-19,Expense,Groceries,UPI,Reliance Fresh,1096.42,Groceries purchase
+TXN-01376,2025-08-27,Expense,Groceries,Debit Card,Local Sabzi Mandi,714.87,Groceries purchase
+TXN-01377,2025-08-02,Expense,Groceries,UPI,Zepto,800.38,Groceries purchase
+TXN-01378,2025-08-17,Expense,Groceries,Credit Card,Zepto,483.07,Groceries purchase
+TXN-01379,2025-08-06,Expense,Dining & Cafes,Cash,Haldiram's,439.73,Dining & Cafes purchase
+TXN-01380,2025-08-21,Expense,Dining & Cafes,Credit Card,Zomato,832.01,Dining & Cafes purchase
+TXN-01381,2025-08-16,Expense,Dining & Cafes,Credit Card,Haldiram's,659.84,Dining & Cafes purchase
+TXN-01382,2025-08-11,Expense,Dining & Cafes,Credit Card,Dominos,935.75,Dining & Cafes purchase
+TXN-01383,2025-08-04,Expense,Dining & Cafes,UPI,Blue Tokai Coffee,802.58,Dining & Cafes purchase
+TXN-01384,2025-08-14,Expense,Dining & Cafes,Cash,Haldiram's,625.38,Dining & Cafes purchase
+TXN-01385,2025-08-10,Expense,Dining & Cafes,Cash,Haldiram's,938.54,Dining & Cafes purchase
+TXN-01386,2025-08-27,Expense,Dining & Cafes,Cash,Zomato,625.36,Dining & Cafes purchase
+TXN-01387,2025-08-15,Expense,Dining & Cafes,UPI,Blue Tokai Coffee,718.72,Dining & Cafes purchase
+TXN-01388,2025-08-09,Expense,Dining & Cafes,Credit Card,Zomato,448.82,Dining & Cafes purchase
+TXN-01389,2025-08-25,Expense,Dining & Cafes,Credit Card,Third Wave Coffee,535.97,Dining & Cafes purchase
+TXN-01390,2025-08-27,Expense,Dining & Cafes,UPI,Dominos,352.62,Dining & Cafes purchase
+TXN-01391,2025-08-14,Expense,Transportation,UPI,Delhi Metro Recharge,717.29,Transportation purchase
+TXN-01392,2025-08-17,Expense,Transportation,Debit Card,Ola Cabs,153.64,Transportation purchase
+TXN-01393,2025-08-25,Expense,Transportation,Debit Card,Rapido,663.41,Transportation purchase
+TXN-01394,2025-08-25,Expense,Transportation,UPI,Delhi Metro Recharge,410.43,Transportation purchase
+TXN-01395,2025-08-09,Expense,Transportation,Cash,Delhi Metro Recharge,764.52,Transportation purchase
+TXN-01396,2025-08-30,Expense,Transportation,Debit Card,Rapido,655.23,Transportation purchase
+TXN-01397,2025-08-29,Expense,Transportation,Cash,Rapido,933.37,Transportation purchase
+TXN-01398,2025-08-04,Expense,Transportation,UPI,Ola Cabs,650.0,Transportation purchase
+TXN-01399,2025-08-26,Expense,Transportation,UPI,Delhi Metro Recharge,60.0,Transportation purchase
+TXN-01400,2025-08-18,Expense,Shopping & Apparel,Credit Card,Uniqlo,1499.79,Shopping & Apparel purchase
+TXN-01401,2025-08-14,Expense,Shopping & Apparel,Credit Card,Myntra,670.99,Shopping & Apparel purchase
+TXN-01402,2025-08-27,Expense,Shopping & Apparel,Credit Card,Decathlon,1161.29,Shopping & Apparel purchase
+TXN-01403,2025-08-31,Expense,Shopping & Apparel,Credit Card,Myntra,2683.42,Shopping & Apparel purchase
+TXN-01404,2025-08-30,Expense,Entertainment & OTT,Auto-Debit,PVR Cinemas,728.51,Entertainment & OTT purchase
+TXN-01405,2025-08-17,Expense,Entertainment & OTT,Auto-Debit,PVR Cinemas,354.3,Entertainment & OTT purchase
+TXN-01406,2025-08-14,Expense,Entertainment & OTT,UPI,BookMyShow,266.16,Entertainment & OTT purchase
+TXN-01407,2025-08-08,Expense,Entertainment & OTT,UPI,Amazon Prime,559.18,Entertainment & OTT purchase
+TXN-01408,2025-08-05,Expense,Entertainment & OTT,UPI,Spotify Premium,209.36,Entertainment & OTT purchase
+TXN-01409,2025-08-28,Expense,Healthcare,UPI,Dr. Lal PathLabs,587.99,Healthcare purchase
+TXN-01410,2025-08-25,Expense,Healthcare,Debit Card,Dr. Lal PathLabs,1030.4,Healthcare purchase
+TXN-01411,2025-08-27,Expense,Education & Upskilling,Credit Card,O'Reilly Tech Books,1727.66,Education & Upskilling purchase
+TXN-01412,2025-08-24,Expense,Education & Upskilling,UPI,GeeksforGeeks Prep,1454.38,Education & Upskilling purchase
+TXN-01413,2025-08-28,Expense,Education & Upskilling,Credit Card,GeeksforGeeks Prep,399.0,Education & Upskilling purchase
+TXN-01414,2025-08-12,Expense,Travel & Leisure,Net Banking,RedBus,2734.8,Travel & Leisure purchase
+TXN-01415,2025-08-15,Expense,Travel & Leisure,Net Banking,MakeMyTrip Hotel,2479.24,Travel & Leisure purchase
+TXN-01416,2025-08-23,Expense,Travel & Leisure,Credit Card,RedBus,2855.28,Travel & Leisure purchase
+TXN-01417,2025-08-31,Expense,Groceries,UPI,Blinkit,490.14,Month-end grocery restock
+TXN-01418,2025-08-12,Refund,Dining & Cafes,UPI,Dominos,817.57,Order cancellation / item return refund
+TXN-01419,2025-09-01,Income,Salary,Net Banking,TechNova Solutions Pvt Ltd - Monthly Salary,74000.0,Monthly salary credit - Sep 2025
+TXN-01420,2025-09-24,Income,Freelance,Net Banking,Web Dev Consulting,12825.0,Project milestone payout
+TXN-01421,2025-09-30,Income,Dividends & Interest,Net Banking,FD Quarterly Interest,2467.83,Quarterly interest/dividend credit
+TXN-01422,2025-09-02,Expense,Housing & Rent,Net Banking,House Rent - Sector 62,16000.0,Monthly apartment rent
+TXN-01423,2025-09-05,Expense,Housing & Rent,Auto-Debit,Society Maintenance Fee,1800.0,Monthly RWA maintenance
+TXN-01424,2025-09-06,Expense,Utilities & Bills,Auto-Debit,UPPCL Electricity Bill,1406.41,Recurring utility payment
+TXN-01425,2025-09-08,Expense,Utilities & Bills,Auto-Debit,Airtel Fiber Broadband,943.0,Recurring utility payment
+TXN-01426,2025-09-14,Expense,Utilities & Bills,UPI,Jio Postpaid,589.0,Recurring utility payment
+TXN-01427,2025-09-15,Expense,Utilities & Bills,UPI,IGL Piped Gas,474.76,Recurring utility payment
+TXN-01428,2025-09-28,Expense,Groceries,UPI,Zepto,1337.19,Groceries purchase
+TXN-01429,2025-09-04,Expense,Groceries,Credit Card,Zepto,180.0,Groceries purchase
+TXN-01430,2025-09-01,Expense,Groceries,Credit Card,BigBasket,630.85,Groceries purchase
+TXN-01431,2025-09-14,Expense,Groceries,Credit Card,BigBasket,1009.09,Groceries purchase
+TXN-01432,2025-09-03,Expense,Groceries,Debit Card,DMart Ready,313.89,Groceries purchase
+TXN-01433,2025-09-11,Expense,Groceries,Credit Card,Reliance Fresh,1292.3,Groceries purchase
+TXN-01434,2025-09-13,Expense,Groceries,Credit Card,Blinkit,937.87,Groceries purchase
+TXN-01435,2025-09-28,Expense,Groceries,Debit Card,Reliance Fresh,1090.91,Groceries purchase
+TXN-01436,2025-09-28,Expense,Groceries,Credit Card,Zepto,637.3,Groceries purchase
+TXN-01437,2025-09-11,Expense,Groceries,Credit Card,Reliance Fresh,1080.4,Groceries purchase
+TXN-01438,2025-09-29,Expense,Groceries,Debit Card,Local Sabzi Mandi,1161.91,Groceries purchase
+TXN-01439,2025-09-20,Expense,Dining & Cafes,UPI,Swiggy,575.89,Dining & Cafes purchase
+TXN-01440,2025-09-21,Expense,Dining & Cafes,Cash,Blue Tokai Coffee,576.26,Dining & Cafes purchase
+TXN-01441,2025-09-08,Expense,Dining & Cafes,Cash,Zomato,584.88,Dining & Cafes purchase
+TXN-01442,2025-09-14,Expense,Dining & Cafes,UPI,Dominos,312.8,Dining & Cafes purchase
+TXN-01443,2025-09-23,Expense,Dining & Cafes,UPI,Haldiram's,484.59,Dining & Cafes purchase
+TXN-01444,2025-09-06,Expense,Dining & Cafes,Cash,Blue Tokai Coffee,483.39,Dining & Cafes purchase
+TXN-01445,2025-09-29,Expense,Dining & Cafes,UPI,Zomato,612.01,Dining & Cafes purchase
+TXN-01446,2025-09-26,Expense,Transportation,UPI,IndianOil Petrol,719.95,Transportation purchase
+TXN-01447,2025-09-12,Expense,Transportation,Debit Card,Rapido,184.78,Transportation purchase
+TXN-01448,2025-09-05,Expense,Transportation,UPI,Ola Cabs,427.5,Transportation purchase
+TXN-01449,2025-09-14,Expense,Transportation,Cash,Delhi Metro Recharge,845.18,Transportation purchase
+TXN-01450,2025-09-06,Expense,Transportation,UPI,Uber India,266.67,Transportation purchase
+TXN-01451,2025-09-20,Expense,Transportation,Debit Card,Ola Cabs,246.21,Transportation purchase
+TXN-01452,2025-09-22,Expense,Transportation,UPI,Rapido,512.6,Transportation purchase
+TXN-01453,2025-09-30,Expense,Transportation,Cash,Delhi Metro Recharge,679.54,Transportation purchase
+TXN-01454,2025-09-15,Expense,Shopping & Apparel,Debit Card,Flipkart,1558.57,Shopping & Apparel purchase
+TXN-01455,2025-09-15,Expense,Shopping & Apparel,UPI,Amazon India,2546.72,Shopping & Apparel purchase
+TXN-01456,2025-09-29,Expense,Shopping & Apparel,UPI,Flipkart,2192.6,Shopping & Apparel purchase
+TXN-01457,2025-09-03,Expense,Entertainment & OTT,UPI,PVR Cinemas,785.71,Entertainment & OTT purchase
+TXN-01458,2025-09-19,Expense,Entertainment & OTT,UPI,BookMyShow,705.15,Entertainment & OTT purchase
+TXN-01459,2025-09-23,Expense,Entertainment & OTT,UPI,BookMyShow,1201.74,Entertainment & OTT purchase
+TXN-01460,2025-09-07,Expense,Healthcare,Debit Card,Max Clinic Consultation,797.68,Healthcare purchase
+TXN-01461,2025-09-04,Expense,Healthcare,UPI,Max Clinic Consultation,180.0,Healthcare purchase
+TXN-01462,2025-09-19,Expense,Healthcare,Debit Card,Dr. Lal PathLabs,1611.91,Healthcare purchase
+TXN-01463,2025-09-01,Expense,Education & Upskilling,Net Banking,GeeksforGeeks Prep,921.15,Education & Upskilling purchase
+TXN-01464,2025-09-09,Expense,Education & Upskilling,Credit Card,Coursera Subscription,1203.94,Education & Upskilling purchase
+TXN-01465,2025-09-30,Expense,Education & Upskilling,Net Banking,GeeksforGeeks Prep,1804.78,Education & Upskilling purchase
+TXN-01466,2025-09-25,Expense,Travel & Leisure,Credit Card,IndiGo Airlines,650.0,Travel & Leisure purchase
+TXN-01467,2025-09-08,Expense,Travel & Leisure,UPI,MakeMyTrip Hotel,1023.19,Travel & Leisure purchase
+TXN-01468,2025-09-30,Expense,Groceries,UPI,Blinkit,722.53,Month-end grocery restock
+TXN-01469,2025-10-01,Income,Salary,Net Banking,TechNova Solutions Pvt Ltd - Monthly Salary,74000.0,Monthly salary credit - Oct 2025
+TXN-01470,2025-10-20,Income,Freelance,Net Banking,Data Analytics Gig,8740.0,Project milestone payout
+TXN-01471,2025-10-02,Expense,Housing & Rent,Net Banking,House Rent - Sector 62,16000.0,Monthly apartment rent
+TXN-01472,2025-10-05,Expense,Housing & Rent,Auto-Debit,Society Maintenance Fee,1800.0,Monthly RWA maintenance
+TXN-01473,2025-10-16,Expense,Utilities & Bills,Auto-Debit,UPPCL Electricity Bill,1389.77,Recurring utility payment
+TXN-01474,2025-10-06,Expense,Utilities & Bills,Auto-Debit,Airtel Fiber Broadband,943.0,Recurring utility payment
+TXN-01475,2025-10-10,Expense,Utilities & Bills,UPI,Jio Postpaid,589.0,Recurring utility payment
+TXN-01476,2025-10-18,Expense,Utilities & Bills,UPI,IGL Piped Gas,745.23,Recurring utility payment
+TXN-01477,2025-10-02,Expense,Groceries,Credit Card,DMart Ready,307.59,Groceries purchase
+TXN-01478,2025-10-24,Expense,Groceries,UPI,Blinkit,565.88,Groceries purchase
+TXN-01479,2025-10-30,Expense,Groceries,Debit Card,DMart Ready,960.68,Groceries purchase
+TXN-01480,2025-10-24,Expense,Groceries,Debit Card,BigBasket,987.74,Groceries purchase
+TXN-01481,2025-10-07,Expense,Groceries,UPI,Local Sabzi Mandi,908.41,Groceries purchase
+TXN-01482,2025-10-29,Expense,Groceries,Debit Card,Local Sabzi Mandi,367.91,Groceries purchase
+TXN-01483,2025-10-17,Expense,Groceries,Debit Card,BigBasket,180.0,Groceries purchase
+TXN-01484,2025-10-09,Expense,Groceries,Debit Card,DMart Ready,837.39,Groceries purchase
+TXN-01485,2025-10-24,Expense,Groceries,Debit Card,Blinkit,669.03,Groceries purchase
+TXN-01486,2025-10-15,Expense,Groceries,UPI,BigBasket,967.0,Groceries purchase
+TXN-01487,2025-10-25,Expense,Groceries,UPI,Reliance Fresh,1044.63,Groceries purchase
+TXN-01488,2025-10-24,Expense,Groceries,Credit Card,Zepto,864.24,Groceries purchase
+TXN-01489,2025-10-03,Expense,Dining & Cafes,Credit Card,Zomato,702.43,Dining & Cafes purchase
+TXN-01490,2025-10-09,Expense,Dining & Cafes,Cash,Zomato,575.01,Dining & Cafes purchase
+TXN-01491,2025-10-15,Expense,Dining & Cafes,Credit Card,Dominos,647.22,Dining & Cafes purchase
+TXN-01492,2025-10-24,Expense,Dining & Cafes,Cash,Blue Tokai Coffee,350.88,Dining & Cafes purchase
+TXN-01493,2025-10-19,Expense,Dining & Cafes,Credit Card,Dominos,476.89,Dining & Cafes purchase
+TXN-01494,2025-10-31,Expense,Dining & Cafes,Credit Card,Zomato,567.23,Dining & Cafes purchase
+TXN-01495,2025-10-22,Expense,Dining & Cafes,UPI,Haldiram's,716.93,Dining & Cafes purchase
+TXN-01496,2025-10-01,Expense,Dining & Cafes,Cash,Third Wave Coffee,425.5,Dining & Cafes purchase
+TXN-01497,2025-10-11,Expense,Dining & Cafes,Cash,Swiggy,645.08,Dining & Cafes purchase
+TXN-01498,2025-10-21,Expense,Dining & Cafes,UPI,Dominos,456.2,Dining & Cafes purchase
+TXN-01499,2025-10-27,Expense,Dining & Cafes,Credit Card,Dominos,491.79,Dining & Cafes purchase
+TXN-01500,2025-10-10,Expense,Dining & Cafes,Cash,Haldiram's,719.08,Dining & Cafes purchase
+TXN-01501,2025-10-04,Expense,Dining & Cafes,UPI,Zomato,120.0,Dining & Cafes purchase
+TXN-01502,2025-10-31,Expense,Dining & Cafes,UPI,Blue Tokai Coffee,208.85,Dining & Cafes purchase
+TXN-01503,2025-10-04,Expense,Transportation,UPI,Delhi Metro Recharge,74.63,Transportation purchase
+TXN-01504,2025-10-29,Expense,Transportation,Cash,Delhi Metro Recharge,60.0,Transportation purchase
+TXN-01505,2025-10-13,Expense,Transportation,Debit Card,IndianOil Petrol,283.65,Transportation purchase
+TXN-01506,2025-10-22,Expense,Transportation,Cash,Ola Cabs,654.85,Transportation purchase
+TXN-01507,2025-10-14,Expense,Transportation,Cash,Delhi Metro Recharge,385.93,Transportation purchase
+TXN-01508,2025-10-29,Expense,Transportation,Debit Card,Uber India,511.43,Transportation purchase
+TXN-01509,2025-10-27,Expense,Transportation,Debit Card,Ola Cabs,743.2,Transportation purchase
+TXN-01510,2025-10-14,Expense,Transportation,Debit Card,Uber India,805.2,Transportation purchase
+TXN-01511,2025-10-23,Expense,Transportation,Debit Card,Delhi Metro Recharge,442.02,Transportation purchase
+TXN-01512,2025-10-15,Expense,Shopping & Apparel,Credit Card,Flipkart,3463.01,Shopping & Apparel purchase
+TXN-01513,2025-10-04,Expense,Shopping & Apparel,Debit Card,Flipkart,2185.78,Shopping & Apparel purchase
+TXN-01514,2025-10-18,Expense,Shopping & Apparel,Debit Card,Flipkart,1244.63,Shopping & Apparel purchase
+TXN-01515,2025-10-02,Expense,Shopping & Apparel,UPI,Flipkart,1490.67,Shopping & Apparel purchase
+TXN-01516,2025-10-07,Expense,Shopping & Apparel,Credit Card,Decathlon,593.46,Shopping & Apparel purchase
+TXN-01517,2025-10-03,Expense,Shopping & Apparel,Debit Card,Myntra,1193.26,Shopping & Apparel purchase
+TXN-01518,2025-10-21,Expense,Shopping & Apparel,Debit Card,Uniqlo,1730.01,Shopping & Apparel purchase
+TXN-01519,2025-10-02,Expense,Entertainment & OTT,UPI,Spotify Premium,775.0,Entertainment & OTT purchase
+TXN-01520,2025-10-05,Expense,Entertainment & OTT,Auto-Debit,Spotify Premium,1031.82,Entertainment & OTT purchase
+TXN-01521,2025-10-27,Expense,Healthcare,Credit Card,1mg Order,268.02,Healthcare purchase
+TXN-01522,2025-10-27,Expense,Education & Upskilling,Credit Card,O'Reilly Tech Books,1346.41,Education & Upskilling purchase
+TXN-01523,2025-10-25,Expense,Education & Upskilling,Credit Card,Coursera Subscription,629.73,Education & Upskilling purchase
+TXN-01524,2025-10-28,Expense,Travel & Leisure,Credit Card,MakeMyTrip Hotel,2922.17,Travel & Leisure purchase
+TXN-01525,2025-10-18,Expense,Travel & Leisure,Net Banking,MakeMyTrip Hotel,2255.8,Travel & Leisure purchase
+TXN-01526,2025-10-04,Expense,Travel & Leisure,UPI,IRCTC Rail Ticket,650.0,Travel & Leisure purchase
+TXN-01527,2025-10-05,Expense,Travel & Leisure,Credit Card,IndiGo Airlines,3421.13,Travel & Leisure purchase
+TXN-01528,2025-10-31,Expense,Groceries,UPI,Blinkit,823.99,Month-end grocery restock
+TXN-01529,2025-10-21,Refund,Shopping & Apparel,UPI,Amazon India,459.1,Order cancellation / item return refund
+TXN-01530,2025-11-01,Income,Salary,Net Banking,TechNova Solutions Pvt Ltd - Monthly Salary,74000.0,Monthly salary credit - Nov 2025
+TXN-01531,2025-11-02,Expense,Housing & Rent,Net Banking,House Rent - Sector 62,16000.0,Monthly apartment rent
+TXN-01532,2025-11-05,Expense,Housing & Rent,Auto-Debit,Society Maintenance Fee,1800.0,Monthly RWA maintenance
+TXN-01533,2025-11-14,Expense,Utilities & Bills,Auto-Debit,UPPCL Electricity Bill,986.68,Recurring utility payment
+TXN-01534,2025-11-07,Expense,Utilities & Bills,Auto-Debit,Airtel Fiber Broadband,943.0,Recurring utility payment
+TXN-01535,2025-11-17,Expense,Utilities & Bills,UPI,Jio Postpaid,589.0,Recurring utility payment
+TXN-01536,2025-11-07,Expense,Utilities & Bills,UPI,IGL Piped Gas,687.02,Recurring utility payment
+TXN-01537,2025-11-15,Expense,Groceries,Debit Card,Local Sabzi Mandi,626.4,Groceries purchase
+TXN-01538,2025-11-19,Expense,Groceries,UPI,Zepto,649.15,Groceries purchase
+TXN-01539,2025-11-17,Expense,Groceries,UPI,Local Sabzi Mandi,477.68,Groceries purchase
+TXN-01540,2025-11-02,Expense,Groceries,Credit Card,Reliance Fresh,610.63,Groceries purchase
+TXN-01541,2025-11-17,Expense,Groceries,Debit Card,Zepto,956.92,Groceries purchase
+TXN-01542,2025-11-21,Expense,Groceries,UPI,Blinkit,759.44,Groceries purchase
+TXN-01543,2025-11-16,Expense,Groceries,Debit Card,Zepto,925.17,Groceries purchase
+TXN-01544,2025-11-22,Expense,Groceries,UPI,Zepto,935.81,Groceries purchase
+TXN-01545,2025-11-23,Expense,Groceries,Debit Card,Blinkit,1242.61,Groceries purchase
+TXN-01546,2025-11-29,Expense,Groceries,UPI,DMart Ready,710.31,Groceries purchase
+TXN-01547,2025-11-20,Expense,Groceries,UPI,Blinkit,347.41,Groceries purchase
+TXN-01548,2025-11-05,Expense,Groceries,Debit Card,Local Sabzi Mandi,1161.51,Groceries purchase
+TXN-01549,2025-11-21,Expense,Groceries,Credit Card,Local Sabzi Mandi,713.92,Groceries purchase
+TXN-01550,2025-11-23,Expense,Groceries,Debit Card,Zepto,1176.67,Groceries purchase
+TXN-01551,2025-11-20,Expense,Groceries,Credit Card,DMart Ready,942.68,Groceries purchase
+TXN-01552,2025-11-17,Expense,Dining & Cafes,Cash,Haldiram's,488.53,Dining & Cafes purchase
+TXN-01553,2025-11-04,Expense,Dining & Cafes,Cash,Zomato,603.71,Dining & Cafes purchase
+TXN-01554,2025-11-28,Expense,Dining & Cafes,Cash,Dominos,988.24,Dining & Cafes purchase
+TXN-01555,2025-11-29,Expense,Dining & Cafes,Cash,Dominos,1018.48,Dining & Cafes purchase
+TXN-01556,2025-11-28,Expense,Dining & Cafes,UPI,Haldiram's,536.65,Dining & Cafes purchase
+TXN-01557,2025-11-15,Expense,Dining & Cafes,UPI,Haldiram's,558.45,Dining & Cafes purchase
+TXN-01558,2025-11-11,Expense,Dining & Cafes,Credit Card,Haldiram's,778.3,Dining & Cafes purchase
+TXN-01559,2025-11-14,Expense,Dining & Cafes,Cash,Zomato,317.04,Dining & Cafes purchase
+TXN-01560,2025-11-11,Expense,Dining & Cafes,Credit Card,Blue Tokai Coffee,599.94,Dining & Cafes purchase
+TXN-01561,2025-11-22,Expense,Dining & Cafes,Credit Card,Blue Tokai Coffee,513.79,Dining & Cafes purchase
+TXN-01562,2025-11-05,Expense,Dining & Cafes,Cash,Haldiram's,595.34,Dining & Cafes purchase
+TXN-01563,2025-11-03,Expense,Dining & Cafes,UPI,Zomato,319.99,Dining & Cafes purchase
+TXN-01564,2025-11-14,Expense,Transportation,UPI,IndianOil Petrol,60.0,Transportation purchase
+TXN-01565,2025-11-26,Expense,Transportation,UPI,Ola Cabs,60.0,Transportation purchase
+TXN-01566,2025-11-02,Expense,Transportation,Cash,Ola Cabs,169.48,Transportation purchase
+TXN-01567,2025-11-18,Expense,Transportation,Debit Card,Uber India,340.74,Transportation purchase
+TXN-01568,2025-11-14,Expense,Transportation,Debit Card,Rapido,383.77,Transportation purchase
+TXN-01569,2025-11-28,Expense,Transportation,Cash,Uber India,963.68,Transportation purchase
+TXN-01570,2025-11-20,Expense,Shopping & Apparel,UPI,Flipkart,3212.32,Shopping & Apparel purchase
+TXN-01571,2025-11-04,Expense,Shopping & Apparel,Debit Card,Uniqlo,1118.38,Shopping & Apparel purchase
+TXN-01572,2025-11-07,Expense,Shopping & Apparel,Credit Card,Decathlon,2444.55,Shopping & Apparel purchase
+TXN-01573,2025-11-08,Expense,Shopping & Apparel,Credit Card,Flipkart,1680.33,Shopping & Apparel purchase
+TXN-01574,2025-11-28,Expense,Shopping & Apparel,Debit Card,Flipkart,1804.58,Shopping & Apparel purchase
+TXN-01575,2025-11-04,Expense,Shopping & Apparel,UPI,Uniqlo,2280.14,Shopping & Apparel purchase
+TXN-01576,2025-11-26,Expense,Entertainment & OTT,UPI,Amazon Prime,723.37,Entertainment & OTT purchase
+TXN-01577,2025-11-25,Expense,Entertainment & OTT,Auto-Debit,Amazon Prime,455.01,Entertainment & OTT purchase
+TXN-01578,2025-11-22,Expense,Entertainment & OTT,Auto-Debit,Amazon Prime,847.88,Entertainment & OTT purchase
+TXN-01579,2025-11-20,Expense,Healthcare,Credit Card,Dr. Lal PathLabs,376.13,Healthcare purchase
+TXN-01580,2025-11-06,Expense,Education & Upskilling,UPI,O'Reilly Tech Books,1153.17,Education & Upskilling purchase
+TXN-01581,2025-11-12,Expense,Travel & Leisure,Credit Card,MakeMyTrip Hotel,5257.44,Travel & Leisure purchase
+TXN-01582,2025-11-28,Expense,Travel & Leisure,Credit Card,RedBus,2645.39,Travel & Leisure purchase
+TXN-01583,2025-11-03,Expense,Travel & Leisure,Credit Card,IRCTC Rail Ticket,3976.54,Travel & Leisure purchase
+TXN-01584,2025-11-03,Expense,Travel & Leisure,UPI,MakeMyTrip Hotel,2500.67,Travel & Leisure purchase
+TXN-01585,2025-11-30,Expense,Groceries,UPI,Blinkit,575.72,Month-end grocery restock
+TXN-01586,2025-12-01,Income,Salary,Net Banking,TechNova Solutions Pvt Ltd - Monthly Salary,74000.0,Monthly salary credit - Dec 2025
+TXN-01587,2025-12-17,Income,Freelance,Net Banking,Web Dev Consulting,9078.0,Project milestone payout
+TXN-01588,2025-12-31,Income,Dividends & Interest,Net Banking,Nifty 50 Index Dividend,1698.62,Quarterly interest/dividend credit
+TXN-01589,2025-12-02,Expense,Housing & Rent,Net Banking,House Rent - Sector 62,16000.0,Monthly apartment rent
+TXN-01590,2025-12-05,Expense,Housing & Rent,Auto-Debit,Society Maintenance Fee,1800.0,Monthly RWA maintenance
+TXN-01591,2025-12-15,Expense,Utilities & Bills,Auto-Debit,UPPCL Electricity Bill,1177.07,Recurring utility payment
+TXN-01592,2025-12-07,Expense,Utilities & Bills,Auto-Debit,Airtel Fiber Broadband,943.0,Recurring utility payment
+TXN-01593,2025-12-06,Expense,Utilities & Bills,UPI,Jio Postpaid,589.0,Recurring utility payment
+TXN-01594,2025-12-08,Expense,Utilities & Bills,UPI,IGL Piped Gas,758.91,Recurring utility payment
+TXN-01595,2025-12-25,Expense,Groceries,Credit Card,Blinkit,1005.85,Groceries purchase
+TXN-01596,2025-12-22,Expense,Groceries,UPI,DMart Ready,801.83,Groceries purchase
+TXN-01597,2025-12-15,Expense,Groceries,Credit Card,Zepto,765.47,Groceries purchase
+TXN-01598,2025-12-16,Expense,Groceries,Credit Card,Zepto,570.57,Groceries purchase
+TXN-01599,2025-12-14,Expense,Groceries,Debit Card,BigBasket,957.7,Groceries purchase
+TXN-01600,2025-12-25,Expense,Groceries,Credit Card,Blinkit,547.51,Groceries purchase
+TXN-01601,2025-12-12,Expense,Groceries,Debit Card,Blinkit,1032.99,Groceries purchase
+TXN-01602,2025-12-10,Expense,Groceries,Credit Card,Reliance Fresh,1167.29,Groceries purchase
+TXN-01603,2025-12-19,Expense,Groceries,Debit Card,Local Sabzi Mandi,937.29,Groceries purchase
+TXN-01604,2025-12-22,Expense,Groceries,Debit Card,Blinkit,728.4,Groceries purchase
+TXN-01605,2025-12-13,Expense,Dining & Cafes,Cash,Zomato,628.95,Dining & Cafes purchase
+TXN-01606,2025-12-01,Expense,Dining & Cafes,UPI,Blue Tokai Coffee,445.92,Dining & Cafes purchase
+TXN-01607,2025-12-31,Expense,Dining & Cafes,UPI,Swiggy,744.53,Dining & Cafes purchase
+TXN-01608,2025-12-25,Expense,Dining & Cafes,Credit Card,Blue Tokai Coffee,120.0,Dining & Cafes purchase
+TXN-01609,2025-12-11,Expense,Dining & Cafes,UPI,Zomato,439.45,Dining & Cafes purchase
+TXN-01610,2025-12-16,Expense,Dining & Cafes,Cash,Haldiram's,120.0,Dining & Cafes purchase
+TXN-01611,2025-12-06,Expense,Dining & Cafes,UPI,Haldiram's,161.19,Dining & Cafes purchase
+TXN-01612,2025-12-18,Expense,Dining & Cafes,Cash,Swiggy,847.33,Dining & Cafes purchase
+TXN-01613,2025-12-03,Expense,Transportation,Debit Card,Uber India,692.75,Transportation purchase
+TXN-01614,2025-12-14,Expense,Transportation,UPI,Rapido,272.94,Transportation purchase
+TXN-01615,2025-12-30,Expense,Transportation,UPI,IndianOil Petrol,69.35,Transportation purchase
+TXN-01616,2025-12-19,Expense,Transportation,Debit Card,Ola Cabs,60.0,Transportation purchase
+TXN-01617,2025-12-13,Expense,Transportation,Cash,Rapido,318.69,Transportation purchase
+TXN-01618,2025-12-10,Expense,Transportation,UPI,Rapido,1089.31,Transportation purchase
+TXN-01619,2025-12-01,Expense,Transportation,Debit Card,Delhi Metro Recharge,573.07,Transportation purchase
+TXN-01620,2025-12-26,Expense,Transportation,Cash,Rapido,314.51,Transportation purchase
+TXN-01621,2025-12-03,Expense,Shopping & Apparel,UPI,Amazon India,1898.81,Shopping & Apparel purchase
+TXN-01622,2025-12-08,Expense,Shopping & Apparel,UPI,Uniqlo,379.28,Shopping & Apparel purchase
+TXN-01623,2025-12-13,Expense,Shopping & Apparel,Debit Card,Amazon India,1327.01,Shopping & Apparel purchase
+TXN-01624,2025-12-13,Expense,Shopping & Apparel,UPI,Flipkart,1624.61,Shopping & Apparel purchase
+TXN-01625,2025-12-11,Expense,Entertainment & OTT,Credit Card,Netflix India,525.89,Entertainment & OTT purchase
+TXN-01626,2025-12-17,Expense,Entertainment & OTT,Auto-Debit,Netflix India,771.43,Entertainment & OTT purchase
+TXN-01627,2025-12-17,Expense,Entertainment & OTT,Auto-Debit,Spotify Premium,646.5,Entertainment & OTT purchase
+TXN-01628,2025-12-12,Expense,Healthcare,Credit Card,1mg Order,1190.75,Healthcare purchase
+TXN-01629,2025-12-08,Expense,Healthcare,UPI,1mg Order,580.23,Healthcare purchase
+TXN-01630,2025-12-09,Expense,Healthcare,UPI,1mg Order,1294.02,Healthcare purchase
+TXN-01631,2025-12-25,Expense,Education & Upskilling,Net Banking,Coursera Subscription,1964.47,Education & Upskilling purchase
+TXN-01632,2025-12-06,Expense,Education & Upskilling,Net Banking,GeeksforGeeks Prep,664.93,Education & Upskilling purchase
+TXN-01633,2025-12-25,Expense,Travel & Leisure,UPI,RedBus,1423.53,Travel & Leisure purchase
+TXN-01634,2025-12-22,Expense,Travel & Leisure,UPI,IndiGo Airlines,3869.36,Travel & Leisure purchase
+TXN-01635,2025-12-28,Expense,Travel & Leisure,UPI,IndiGo Airlines,2189.52,Travel & Leisure purchase
+TXN-01636,2025-12-31,Expense,Groceries,UPI,Blinkit,440.57,Month-end grocery restock
+TXN-01637,2025-12-19,Refund,Shopping & Apparel,UPI,Flipkart,1205.6,Order cancellation / item return refund
+TXN-01013,2025-01-07,Expense,Groceries,Credit Card,Reliance Fresh,403.3,Groceries purchase
+TXN-01046,2025-01-17,Expense,Travel & Leisure,Net Banking,IRCTC Rail Ticket,1493.07,Travel & Leisure purchase
+TXN-01099,2025-03-05,Expense,Housing & Rent,Auto-Debit,Society Maintenance Fee,1800.0,Monthly RWA maintenance
+TXN-01151,2025-04-02,Expense,Housing & Rent,Net Banking,House Rent - Sector 62,16000.0,Monthly apartment rent
+TXN-01211,2025-05-03,Expense,Groceries,UPI,Reliance Fresh,531.06,Groceries purchase
+TXN-01306,2025-06-15,Expense,Travel & Leisure,Credit Card,IRCTC Rail Ticket,2775.71,Travel & Leisure purchase
+TXN-01413,2025-08-28,Expense,Education & Upskilling,Credit Card,GeeksforGeeks Prep,399.0,Education & Upskilling purchase
+TXN-01502,2025-10-31,Expense,Dining & Cafes,UPI,Blue Tokai Coffee,208.85,Dining & Cafes purchase
+TXN-01638,2025-03-14,Expense,Dining & Cafes,UPI,Zomato,-450.0,Corrupted negative expense entry
+TXN-01639,2025-06-19,Expense,Shopping & Apparel,Credit Card,Myntra,-1299.0,Negative amount error
+TXN-01640,2025-09-05,Income,Freelance,Net Banking,Client Reversal,0.0,Zero amount invalid record
+TXN-01641,2025-02-30,Expense,Groceries,UPI,Blinkit,620.0,Invalid calendar date (Feb 30)
+TXN-01642,not-a-date,Expense,Transportation,Cash,Uber India,310.0,Malformed date string
+TXN-01643,2025-05-11,Expense,Healthcare,UPI,Apollo Pharmacy,,Missing transaction amount
+TXN-01644,2025-08-22,Expense,,Debit Card,Unknown POS,780.0,Missing category

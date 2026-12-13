@@ -1,0 +1,8 @@
+transaction_id,transaction_date,transaction_type,category,payment_method,merchant,amount,notes,rejection_reason
+TXN-01638,2025-03-14,Expense,Dining & Cafes,UPI,Zomato,-450.0,Corrupted negative expense entry,"Missing, zero, or negative amount"
+TXN-01639,2025-06-19,Expense,Shopping & Apparel,Credit Card,Myntra,-1299.0,Negative amount error,"Missing, zero, or negative amount"
+TXN-01640,2025-09-05,Income,Freelance,Net Banking,Client Reversal,0.0,Zero amount invalid record,"Missing, zero, or negative amount"
+TXN-01641,2025-02-30,Expense,Groceries,UPI,Blinkit,620.0,Invalid calendar date (Feb 30),Invalid or missing transaction_date
+TXN-01642,not-a-date,Expense,Transportation,Cash,Uber India,310.0,Malformed date string,Invalid or missing transaction_date
+TXN-01643,2025-05-11,Expense,Healthcare,UPI,Apollo Pharmacy,,Missing transaction amount,"Missing, zero, or negative amount"
+TXN-01644,2025-08-22,Expense,,Debit Card,Unknown POS,780.0,Missing category,Unknown or missing category: nan

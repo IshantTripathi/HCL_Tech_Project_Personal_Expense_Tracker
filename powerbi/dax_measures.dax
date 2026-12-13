@@ -1,0 +1,129 @@
+// =============================================================================
+// File: powerbi/dax_measures.dax
+// Project: Personal Expense Tracker and Budget Dashboard
+// Purpose: Ready-to-use DAX Measures for Power BI Desktop
+//          Create a dedicated Measure Table named `_Measures` and add these.
+// =============================================================================
+
+// -----------------------------------------------------------------------------
+// 1. CORE KPI MEASURES (Used in Top 5 KPI Cards)
+// -----------------------------------------------------------------------------
+
+Total Income =
+// REMOVEFILTERS(dim_categories) ensures selecting an Expense Category slicer
+// does not zero out Income or distort Remaining Balance / Savings.
+CALCULATE(
+    SUM(fact_transactions[amount]),
+    fact_transactions[transaction_type] = "Income",
+    REMOVEFILTERS(dim_categories)
+)
+
+Gross Expenses =
+CALCULATE(
+    SUM(fact_transactions[amount]),
+    fact_transactions[transaction_type] = "Expense"
+)
+
+Total Refunds =
+CALCULATE(
+    SUM(fact_transactions[amount]),
+    fact_transactions[transaction_type] = "Refund"
+)
+
+Total Expenses =
+// Net Expenses = Gross Expenses - Refunds (consistent with Python & Oracle SQL)
+COALESCE([Gross Expenses], 0) - COALESCE([Total Refunds], 0)
+
+Remaining Balance =
+COALESCE([Total Income], 0) - COALESCE([Total Expenses], 0)
+
+Savings =
+MAX(0, [Remaining Balance])
+
+Savings Rate % =
+DIVIDE([Savings], [Total Income], 0)
+
+Total Budget =
+// Budgets are defined at Month x Expense Category granularity (not Payment Method)
+SUM(fact_monthly_budgets[monthly_budget_limit])
+
+Monthly Budget Utilisation % =
+MAX(0, DIVIDE([Total Expenses], [Total Budget], 0))
+
+// -----------------------------------------------------------------------------
+// 2. BUDGET VARIANCE & ALERT STATUS MEASURES
+// -----------------------------------------------------------------------------
+
+Budget Variance =
+[Total Budget] - [Total Expenses]
+
+Budget Status =
+VAR Util = [Monthly Budget Utilisation %]
+RETURN
+SWITCH(
+    TRUE(),
+    [Total Budget] = 0 || ISBLANK([Total Budget]), "NO BUDGET",
+    Util > 1.00, "BREACHED",
+    Util >= 0.80, "WARNING",
+    "ON TRACK"
+)
+
+Budget Status Color =
+SWITCH(
+    [Budget Status],
+    "BREACHED", "#DC2626",
+    "WARNING",  "#D97706",
+    "ON TRACK", "#0D9488",
+    "#64748B"
+)
+
+// -----------------------------------------------------------------------------
+// 3. TIME INTELLIGENCE & RANKING MEASURES
+// -----------------------------------------------------------------------------
+
+Previous Month Expenses =
+CALCULATE(
+    [Total Expenses],
+    DATEADD(dim_date[date_key], -1, MONTH)
+)
+
+MoM Expense Growth % =
+DIVIDE(
+    [Total Expenses] - [Previous Month Expenses],
+    [Previous Month Expenses],
+    0
+)
+
+Cumulative Savings =
+CALCULATE(
+    [Savings],
+    FILTER(
+        ALLSELECTED(dim_date[date_key]),
+        dim_date[date_key] <= MAX(dim_date[date_key])
+    )
+)
+
+Expense Transaction Count =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[transaction_type] = "Expense"
+)
+
+Average Expense Ticket =
+DIVIDE([Gross Expenses], [Expense Transaction Count], 0)
+
+Category Expense Share % =
+DIVIDE(
+    [Total Expenses],
+    CALCULATE([Total Expenses], ALLSELECTED(dim_categories[category_name])),
+    0
+)
+
+Category Spend Rank =
+RANKX(
+    ALLSELECTED(dim_categories[category_name]),
+    [Total Expenses],
+    ,
+    DESC,
+    DENSE
+)

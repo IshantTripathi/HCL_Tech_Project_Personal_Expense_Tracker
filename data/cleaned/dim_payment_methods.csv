@@ -1,0 +1,7 @@
+payment_method_id,payment_method_name,method_group
+1,UPI,Digital
+2,Credit Card,Card
+3,Debit Card,Card
+4,Net Banking,Bank Transfer
+5,Cash,Physical
+6,Auto-Debit,Bank Transfer

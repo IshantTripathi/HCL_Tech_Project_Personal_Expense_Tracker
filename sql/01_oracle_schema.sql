@@ -1,0 +1,124 @@
+-- =============================================================================
+-- File: sql/01_oracle_schema.sql
+-- Project: Personal Expense Tracker and Budget Dashboard
+-- Target RDBMS: Oracle Database 19c / 21c / 23ai / Oracle LiveSQL
+-- Purpose: Create normalized relational tables with PK, FK, CHECK, UNIQUE
+--          constraints and analytical indexes.
+-- =============================================================================
+
+-- Clean up existing objects (safe re-run order: child tables first)
+BEGIN
+    EXECUTE IMMEDIATE 'DROP TABLE budget_alerts CASCADE CONSTRAINTS';
+EXCEPTION WHEN OTHERS THEN NULL;
+END;
+/
+BEGIN
+    EXECUTE IMMEDIATE 'DROP TABLE transactions CASCADE CONSTRAINTS';
+EXCEPTION WHEN OTHERS THEN NULL;
+END;
+/
+BEGIN
+    EXECUTE IMMEDIATE 'DROP TABLE monthly_budgets CASCADE CONSTRAINTS';
+EXCEPTION WHEN OTHERS THEN NULL;
+END;
+/
+BEGIN
+    EXECUTE IMMEDIATE 'DROP TABLE payment_methods CASCADE CONSTRAINTS';
+EXCEPTION WHEN OTHERS THEN NULL;
+END;
+/
+BEGIN
+    EXECUTE IMMEDIATE 'DROP TABLE categories CASCADE CONSTRAINTS';
+EXCEPTION WHEN OTHERS THEN NULL;
+END;
+/
+
+-- -----------------------------------------------------------------------------
+-- 1. CATEGORIES (Master Dimension Table)
+-- -----------------------------------------------------------------------------
+CREATE TABLE categories (
+    category_id            NUMBER(5)       CONSTRAINT pk_categories PRIMARY KEY,
+    category_name          VARCHAR2(60)    NOT NULL CONSTRAINT uq_cat_name UNIQUE,
+    category_type          VARCHAR2(10)    NOT NULL
+                           CONSTRAINT chk_cat_type CHECK (category_type IN ('Income', 'Expense')),
+    default_monthly_budget NUMBER(12, 2)
+                           CONSTRAINT chk_cat_default_budget CHECK (
+                               default_monthly_budget IS NULL OR default_monthly_budget > 0
+                           ),
+    created_at             TIMESTAMP       DEFAULT SYSTIMESTAMP NOT NULL
+);
+
+-- -----------------------------------------------------------------------------
+-- 2. PAYMENT_METHODS (Master Dimension Table)
+-- -----------------------------------------------------------------------------
+CREATE TABLE payment_methods (
+    payment_method_id   NUMBER(5)      CONSTRAINT pk_payment_methods PRIMARY KEY,
+    payment_method_name VARCHAR2(40)   NOT NULL CONSTRAINT uq_pm_name UNIQUE,
+    method_group        VARCHAR2(25)   NOT NULL
+                        CONSTRAINT chk_pm_group CHECK (method_group IN ('Digital', 'Card', 'Bank Transfer', 'Physical'))
+);
+
+-- -----------------------------------------------------------------------------
+-- 3. MONTHLY_BUDGETS (Budget Limits per Year, Month & Expense Category)
+-- -----------------------------------------------------------------------------
+CREATE TABLE monthly_budgets (
+    budget_id            NUMBER(10)     CONSTRAINT pk_monthly_budgets PRIMARY KEY,
+    budget_year          NUMBER(4)      NOT NULL
+                         CONSTRAINT chk_bud_year CHECK (budget_year BETWEEN 2000 AND 2100),
+    budget_month         NUMBER(2)      NOT NULL
+                         CONSTRAINT chk_bud_month CHECK (budget_month BETWEEN 1 AND 12),
+    category_id          NUMBER(5)      NOT NULL
+                         CONSTRAINT fk_bud_category REFERENCES categories (category_id),
+    monthly_budget_limit NUMBER(12, 2)  NOT NULL
+                         CONSTRAINT chk_bud_limit CHECK (monthly_budget_limit > 0),
+    CONSTRAINT uq_bud_year_month_cat UNIQUE (budget_year, budget_month, category_id)
+);
+
+-- -----------------------------------------------------------------------------
+-- 4. TRANSACTIONS (Core Fact Table)
+-- -----------------------------------------------------------------------------
+CREATE TABLE transactions (
+    transaction_id    VARCHAR2(20)   CONSTRAINT pk_transactions PRIMARY KEY,
+    transaction_date  DATE           NOT NULL,
+    transaction_type  VARCHAR2(10)   NOT NULL
+                      CONSTRAINT chk_txn_type CHECK (transaction_type IN ('Income', 'Expense', 'Refund')),
+    category_id       NUMBER(5)      NOT NULL
+                      CONSTRAINT fk_txn_category REFERENCES categories (category_id),
+    payment_method_id NUMBER(5)      NOT NULL
+                      CONSTRAINT fk_txn_payment REFERENCES payment_methods (payment_method_id),
+    merchant          VARCHAR2(120)  NOT NULL,
+    amount            NUMBER(12, 2)  NOT NULL
+                      CONSTRAINT chk_txn_amount CHECK (amount > 0),
+    notes             VARCHAR2(255)  DEFAULT 'No remarks',
+    created_at        TIMESTAMP      DEFAULT SYSTIMESTAMP NOT NULL
+);
+
+-- -----------------------------------------------------------------------------
+-- 5. BUDGET_ALERTS (Automated Audit Log populated by PL/SQL Engine & Trigger)
+-- -----------------------------------------------------------------------------
+CREATE TABLE budget_alerts (
+    alert_id          NUMBER GENERATED BY DEFAULT AS IDENTITY CONSTRAINT pk_budget_alerts PRIMARY KEY,
+    alert_timestamp   TIMESTAMP      DEFAULT SYSTIMESTAMP NOT NULL,
+    budget_year       NUMBER(4)      NOT NULL,
+    budget_month      NUMBER(2)      NOT NULL,
+    category_id       NUMBER(5)      NOT NULL
+                      CONSTRAINT fk_alert_category REFERENCES categories (category_id),
+    budget_limit      NUMBER(12, 2)  NOT NULL,
+    actual_spend      NUMBER(12, 2)  NOT NULL,
+    utilisation_pct   NUMBER(7, 2)   NOT NULL,
+    alert_level       VARCHAR2(15)   NOT NULL
+                      CONSTRAINT chk_alert_level CHECK (alert_level IN ('WARNING', 'BREACHED')),
+    trigger_txn_id    VARCHAR2(20),
+    alert_message     VARCHAR2(400)  NOT NULL
+);
+
+-- -----------------------------------------------------------------------------
+-- 6. PERFORMANCE INDEXES
+-- -----------------------------------------------------------------------------
+CREATE INDEX idx_txn_date          ON transactions (transaction_date);
+CREATE INDEX idx_txn_cat_date      ON transactions (category_id, transaction_date);
+CREATE INDEX idx_txn_type_date     ON transactions (transaction_type, transaction_date);
+CREATE INDEX idx_txn_payment       ON transactions (payment_method_id);
+CREATE INDEX idx_alerts_ym_cat     ON budget_alerts (budget_year, budget_month, category_id);
+
+PROMPT [OK] Oracle schema created successfully.
